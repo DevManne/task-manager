@@ -1,0 +1,221 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, #dfe9f3, #ffffff);
+}
+
+.container {
+  text-align: center;
+  padding: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #1f3a6b;
+  margin-bottom: 20px;
+}
+
+h2 {
+  color: #2e6da4;
+  font-size: 18px;
+  margin-bottom: 12px;
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px 28px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 90px;
+}
+
+.stat-card.completed { border-top: 4px solid #27ae60; }
+.stat-card.pending   { border-top: 4px solid #f39c12; }
+.stat-card.overdue   { border-top: 4px solid #e74c3c; }
+
+.stat-number {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1f3a6b;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #777;
+  margin-top: 4px;
+}
+
+/* FORM */
+.form-section {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.input {
+  padding: 10px;
+  width: 100%;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.input.date { width: auto; flex: 1; }
+
+.select {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  margin-bottom: 10px;
+  background: white;
+}
+
+.select.small { margin-bottom: 0; }
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* FILTER BAR */
+.filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filter-bar label {
+  font-size: 14px;
+  color: #555;
+  font-weight: 600;
+}
+
+/* BUTTONS */
+.btn {
+  padding: 10px 18px;
+  margin: 4px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: opacity 0.2s;
+}
+
+.btn:hover { opacity: 0.85; }
+
+.btn.add      { background: #6c63ff; color: white; width: 100%; margin-top: 6px; }
+.btn.download { background: #2e6da4; color: white; }
+.btn.clear    { background: #e74c3c; color: white; }
+.btn.toggle   { background: #27ae60; color: white; }
+.btn.edit     { background: #f39c12; color: white; }
+.btn.delete   { background: #e74c3c; color: white; }
+.btn.save     { background: #27ae60; color: white; }
+.btn.cancel   { background: #aaa;    color: white; }
+
+/* TASK CARDS */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task-card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  border-left: 5px solid #6c63ff;
+  transition: transform 0.1s;
+}
+
+.task-card:hover { transform: translateY(-2px); }
+.task-card.done  { border-left-color: #27ae60; opacity: 0.75; }
+
+.task-header {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.priority-badge {
+  color: white;
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-badge {
+  padding: 2px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.status-done    { background: #d4edda; color: #155724; }
+.status-pending { background: #fff3cd; color: #856404; }
+
+.task-card h3 {
+  margin: 0 0 6px;
+  color: #1f3a6b;
+  font-size: 16px;
+}
+
+.strikethrough { text-decoration: line-through; color: #aaa; }
+
+.task-desc {
+  font-size: 13px;
+  color: #555;
+  margin: 0 0 6px;
+}
+
+.due-date {
+  font-size: 13px;
+  color: #777;
+  margin: 0 0 10px;
+}
+
+.overdue-text { color: #e74c3c; font-weight: bold; }
+
+.task-actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.task-actions .btn {
+  padding: 6px 14px;
+  font-size: 13px;
+}
+
+.edit-mode .input { margin-bottom: 8px; }
+
+.empty {
+  color: #aaa;
+  font-size: 15px;
+  margin-top: 20px;
+}
